@@ -1,7 +1,8 @@
 # Mahammad Ismail — Personal Portfolio
-##Check Here [ [Live]([url](https://ismail-portfolio-bay.vercel.app/)) ]
 Responsive dark-themed portfolio targeting graduate software engineering and Java backend roles. React 18, Vite, Tailwind CSS 4 and custom CSS. No separate backend or external fonts are needed. Web3Forms requires a verified form access key.
 
+## Live
+https://ismail-portfolio-bay.vercel.app/
 ## Run locally
 
 1. Install Node.js 22 LTS (or another version supported by Vite).
